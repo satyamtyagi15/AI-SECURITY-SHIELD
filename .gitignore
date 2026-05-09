@@ -1,0 +1,8 @@
+node_modules/
+.env
+coverage/
+artifacts/
+cache/
+dist/
+.DS_Store
+*.log
